@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Arsa Fit AI | Enterprise Data & Intelligence Infrastructure</title>
+    <meta name="description" content="Arsa Fit AI - Modernizing fitness ecosystems with AI-powered management, Indian food recognition, and elite athlete logic. Founded by Aryan Satapara.">
+    <meta name="keywords" content="Arsa Fit AI, Gym Management Software, Fitness AI, Aryan Satapara, Indian Food Scanner, Gym Tech, Rajkot Startup">
+    <meta name="author" content="Aryan Satapara">
+
+    <meta property="og:title" content="Arsa Fit AI | The Intelligence Brain">
+    <meta property="og:description" content="Enterprise infrastructure upgrade for elite fitness ecosystems.">
+    <meta property="og:image" content="logo.jpeg">
+    <meta property="og:url" content="https://www.arsafitai.com">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { 
+            --primary-white: #ffffff;
+            --secondary-navy: #0a192f; 
+            --tertiary-cyan: #00f2ff; 
+            --text-dark: #020c1b;
+            --gray-bg: #f8fafd;
+            --glass-bg: rgba(10, 25, 47, 0.85);
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: var(--primary-white); 
+            color: var(--text-dark); 
+            margin: 0; 
+            overflow-x: hidden; 
+            scroll-behavior: smooth;
+        }
+
+        /* PREMIUM NAV BAR (Glassmorphism) */
+        nav { 
+            background: var(--glass-bg); 
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            padding: 15px 40px; 
+            position: fixed; 
+            width: 100%; 
+            top: 0; 
+            z-index: 1000; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            box-sizing: border-box;
+            border-bottom: 1px solid rgba(0, 242, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .nav-logo { height: 40px; background: white; padding: 4px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,242,255,0.3); }
+        .brand-name { font-weight: 800; color: var(--primary-white); font-size: 1.4rem; margin-left: 12px; letter-spacing: 1px; }
+        nav a { color: var(--tertiary-cyan); text-decoration: none; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+        nav a:hover { text-shadow: 0 0 8px var(--tertiary-cyan); }
+
+        /* SCROLL ANIMATION CLASSES */
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .delay-1 { transition-delay: 0.2s; }
+        .delay-2 { transition-delay: 0.4s; }
+
+        /* HERO */
+        .hero-section {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at center, #ffffff 0%, var(--gray-bg) 100%);
+            position: relative;
+        }
+        .hero-card-img {
+            max-width: 700px;
+            width: 85%;
+            border-radius: 24px;
+            box-shadow: 0 30px 60px rgba(10, 25, 47, 0.15);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* SECTION STYLES */
+        .container { max-width: 1200px; margin: auto; padding: 120px 20px; }
+        .feature-row { display: flex; align-items: center; gap: 80px; flex-wrap: wrap; margin-bottom: 50px; }
+        .feature-row:nth-child(even) { flex-direction: row-reverse; }
+        
+        .feature-img-box { flex: 1; min-width: 350px; position: relative; }
+        .feature-img-box img { 
+            width: 100%; 
+            border-radius: 24px; 
+            box-shadow: 0 25px 50px rgba(10, 25, 47, 0.12); 
+            transition: transform 0.5s ease;
+        }
+        .feature-img-box img:hover { transform: scale(1.02); }
+
+        .feature-text { flex: 1; min-width: 350px; }
+        .feature-text h2 { font-size: 3.2rem; color: var(--secondary-navy); line-height: 1.1; margin-bottom: 25px; letter-spacing: -1px; }
+        .feature-text p { font-size: 1.25rem; color: #495670; line-height: 1.7; font-weight: 300; }
+        .highlight-bar { height: 4px; width: 80px; background: var(--tertiary-cyan); margin-bottom: 25px; border-radius: 2px; }
+        span.cyan-txt { color: var(--tertiary-cyan); background: var(--secondary-navy); padding: 4px 12px; border-radius: 8px; display: inline-block; margin-top: 10px; }
+
+        .scanner-section { background: var(--gray-bg); position: relative; overflow: hidden; }
+        .boost-section { background: var(--primary-white); }
+        .connect-section { background: var(--secondary-navy); color: var(--primary-white); padding: 140px 20px; text-align: center; position: relative; }
+        .connect-section h2 { font-size: 4rem; margin: 0 0 20px 0; letter-spacing: -1px; }
+        .full-width-img { max-width: 1050px; width: 100%; border-radius: 24px; margin-top: 60px; border: 1px solid rgba(0, 242, 255, 0.3); box-shadow: 0 30px 80px rgba(0,0,0,0.5); }
+
+        /* ENQUIRY BOX */
+        .form-section { background: var(--gray-bg); padding: 120px 20px; }
+        .form-box { 
+            background: linear-gradient(145deg, #0a192f, #071222);
+            padding: 70px; 
+            border-radius: 30px; 
+            color: var(--primary-white); 
+            max-width: 800px; 
+            margin: auto; 
+            box-shadow: 0 40px 80px rgba(10, 25, 47, 0.2); 
+            border: 1px solid rgba(0, 242, 255, 0.1);
+        }
+        .form-box h2 { text-align: center; margin-top: 0; font-size: 3.5rem; letter-spacing: -1px; }
+        .form-box h2 span { color: var(--tertiary-cyan); }
+        input, textarea { 
+            width: 100%; padding: 22px; margin-bottom: 25px; border-radius: 16px; 
+            border: 1px solid rgba(255,255,255,0.05); background: rgba(255,255,255,0.03); 
+            color: white; font-size: 1.1rem; box-sizing: border-box; transition: all 0.3s;
+        }
+        input:focus, textarea:focus { border-color: var(--tertiary-cyan); background: rgba(0, 242, 255, 0.05); outline: none; box-shadow: 0 0 20px rgba(0,242,255,0.1); }
+        .submit-btn { 
+            background: var(--tertiary-cyan); color: var(--secondary-navy); 
+            border: none; padding: 25px; border-radius: 16px; 
+            font-size: 1.2rem; font-weight: 800; cursor: pointer; width: 100%; 
+            text-transform: uppercase; transition: all 0.4s ease; letter-spacing: 2px;
+        }
+        .submit-btn:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0, 242, 255, 0.3); }
+
+        /* FOOTER */
+        footer { text-align: center; padding: 100px 20px; background: var(--primary-white); }
+        .digital-back-card {
+            max-width: 600px;
+            width: 90%;
+            margin: 0 auto 60px;
+            background: var(--secondary-navy);
+            border-radius: 30px;
+            padding: 60px;
+            text-align: left;
+            border: 1px solid rgba(0, 242, 255, 0.2);
+            box-shadow: 0 30px 60px rgba(10, 25, 47, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        .digital-back-card::before {
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(0,242,255,0.05) 0%, transparent 70%);
+            z-index: 0; pointer-events: none;
+        }
+        .card-content { position: relative; z-index: 1; }
+        .card-logo { width: 80px; background: white; padding: 8px; border-radius: 12px; margin-bottom: 35px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .card-info h3 { margin: 0 0 5px 0; color: var(--tertiary-cyan); font-size: 2rem; letter-spacing: 2px; font-weight: 800; }
+        .card-info p { margin: 10px 0; color: var(--primary-white); opacity: 0.85; font-size: 1.1rem; display: flex; align-items: center; gap: 10px; }
+        .card-info strong { color: var(--primary-white); opacity: 1; min-width: 120px; display: inline-block; }
+
+        @media (max-width: 768px) { 
+            .feature-text h2 { font-size: 2.2rem; } 
+            .connect-section h2 { font-size: 2.8rem; }
+            .form-box { padding: 40px 20px; }
+            .digital-back-card { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div style="display: flex; align-items: center;">
+        <img src="logo.jpeg" alt="Arsa Fit AI Logo" class="nav-logo">
+        <div class="brand-name">ARSA FIT AI</div>
+    </div>
+    <a href="#enquiry">ENQUIRY</a>
+</nav>
+
+<div class="hero-section">
+    <img src="card-front.jpeg" alt="Arsa Fit AI Card" class="hero-card-img">
+</div>
+
+<section class="scanner-section">
+    <div class="container">
+        <div class="feature-row">
+            <div class="feature-img-box reveal">
+                <img src="ifsc.jpeg" alt="Indian Food Intelligence">
+            </div>
+            <div class="feature-text reveal delay-1">
+                <div class="highlight-bar"></div>
+                <h2>The Intelligence <br><span class="cyan-txt">Meal Scanner</span></h2>
+                <p>Engineered exclusively for the Indian palate. Our deep learning software identifies and calculates macros for traditional meals with pixel-perfect accuracy, replacing manual entry with instant visual recognition.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="boost-section">
+    <div class="container">
+        <div class="feature-row">
+            <div class="feature-text reveal">
+                <div class="highlight-bar"></div>
+                <h2>Boost Your Gym with <br><span class="cyan-txt">AI Power</span></h2>
+                <p>Automate your entire management logic. From identifying member churn risks before they happen to delivering predictive performance analytics, our AI infrastructure keeps your facility operating at the cutting edge.</p>
+            </div>
+            <div class="feature-img-box reveal delay-1">
+                <img src="gym-ai-boost.jpg" alt="Gym AI Dashboard">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="connect-section">
+    <div class="container">
+        <h2 class="reveal">Connect your Gym with <span style="color:var(--tertiary-cyan)">Modern Tech</span></h2>
+        <p class="reveal delay-1" style="font-size: 1.4rem; opacity: 0.8; font-weight: 300;">The ultimate infrastructure upgrade for elite fitness ecosystems.</p>
+        <img src="gymt.jpeg" class="full-width-img reveal delay-2" alt="Gym Tech Environment">
+    </div>
+</section>
+
+<div class="form-section" id="enquiry">
+    <div class="form-box reveal">
+        <h2>Submit <span>Enquiry</span></h2>
+        <p style="text-align: center; color: white; opacity: 0.7; margin-bottom: 40px; font-weight: 300;">Direct enterprise enquiries to aryansatapara@arsafitai.com</p>
+        
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="c6def0e2-6994-4eea-a227-d94c0e52411a">
+            <input type="checkbox" name="botcheck" style="display: none;">
+            <input type="hidden" name="from_name" value="Arsa Fit AI Website">
+
+            <input type="text" name="GymName" placeholder="Gym Name *" required>
+            <input type="text" name="Location" placeholder="City Location *" required>
+            <input type="email" name="email" placeholder="Business Email Address *" required>
+            <textarea name="message" rows="5" placeholder="Describe your software requirements... *" required></textarea>
+            
+            <button type="submit" class="submit-btn">Initialize Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <div class="digital-back-card reveal">
+        <div class="card-content">
+            <img src="logo.jpeg" alt="Logo" class="card-logo">
+            <div class="card-info">
+                <h3>ARSA FIT AI</h3>
+                <p style="margin-bottom: 25px; color: var(--tertiary-cyan); font-weight: 600; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px;">Enterprise Data & Intelligence</p>
+                <p><strong>Founder:</strong> Aryan Satapara</p>
+                <p><strong>Contact:</strong> aryansatapara@arsafitai.com</p>
+                <p><strong>Headquarters:</strong> Rajkot, Gujarat</p>
+            </div>
+        </div>
+    </div>
+    <p style="color: #999; font-size: 0.95rem; font-weight: 600; letter-spacing: 1px;">&copy; 2026 ARSA FIT AI. ENGINEERED IN INDIA.</p>
+</footer>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const reveals = document.querySelectorAll(".reveal");
+        const revealOnScroll = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                }
+            });
+        }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+
+        reveals.forEach(reveal => { revealOnScroll.observe(reveal); });
+    });
+</script>
+
+</body>
+</html>
